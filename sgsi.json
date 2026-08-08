@@ -1,7 +1,7 @@
 {
-  "rom_url": "https://master.dl.sourceforge.net/project/xiaomi-eu-multilang-miui-roms/xiaomi.eu/MIUI-STABLE-RELEASES/MIUIv12/xiaomi.eu_multi_MIMix3_V12.5.1.0.QEECNXM_v12-10.zip?viasf=1",
-  "rom_name": "xiaomi.eu_multi_MIMix3_V12.5.1.0.QEECNXM_v12-10.zip",
-  "pack_sgsi": "MIMix3_V12.5.1.0.QEECNXM-eu_XiaoxinSGSIs_Pinkdoge.7z",
+  "rom_url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS3.0.330.10.XPACNXM/nezha-ota_full-OS3.0.330.10.XPACNXM-user-17.0-1cd59c84b2.zip",
+  "rom_name": "nezha-ota_full-OS3.0.330.10.XPACNXM-user-17.0-1cd59c84b2.zip",
+  "pack_sgsi": "Xiaomi17Ultra_cn_OS3.0.330.10.XPACNXM_XiaoxinSGSIs_Pinkdoge.7z",
   "make_miui": true,
   "make_flyme": false,
   "make_coloros": false,
