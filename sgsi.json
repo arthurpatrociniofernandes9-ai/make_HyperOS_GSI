@@ -1,6 +1,6 @@
 {
-  "rom_url": "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS3.0.330.10.XPACNXM/nezha-ota_full-OS3.0.330.10.XPACNXM-user-17.0-1cd59c84b2.zip",
-  "rom_name": "nezha-ota_full-OS3.0.330.10.XPACNXM-user-17.0-1cd59c84b2.zip",
+  "rom_url": "https://dl.google.com/dl/android/aosp/blazer-ota-bd1a.250702.001.a3-9bff160f.zip?hl=pt-br",
+  "rom_name": "blazer-ota-bd1a.250702.001.a3-9bff160f.zip",
   "pack_sgsi": "Xiaomi17Ultra_cn_OS3.0.330.10.XPACNXM_XiaoxinSGSIs_Pinkdoge.7z",
   "make_miui": true,
   "make_flyme": false,
